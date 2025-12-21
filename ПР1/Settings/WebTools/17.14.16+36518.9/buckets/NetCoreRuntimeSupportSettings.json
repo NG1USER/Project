@@ -1,0 +1,62 @@
+{
+  "version": "6.2",
+  "runtimes": {
+    "netcoreapp1.0": {
+      "disposition": "Deprecated",
+      "properties": {
+        "learnMoreLinkId": "2100222"
+      }
+    },
+    "netcoreapp1.1": {
+      "disposition": "Deprecated",
+      "properties": {
+        "learnMoreLinkId": "2100222"
+      }
+    },
+    "netcoreapp2.0": {
+      "disposition": "Deprecated",
+      "properties": {
+        "learnMoreLinkId": "2136705"
+      }
+    },
+    "netcoreapp2.1": {
+      "disposition": "Deprecated"
+    },
+    "netcoreapp2.2": {
+      "disposition": "Deprecated"
+    },
+    "netcoreapp3.0": {
+      "disposition": "Deprecated"
+    },
+    "netcoreapp3.1": {
+      "disposition": "Deprecated"
+    },
+    "net5.0": {
+      "disposition": "Deprecated"
+    },
+    "net6.0": {
+      "disposition": "Deprecated"
+    },
+    "net7.0": {
+      "disposition": "Deprecated"
+    },
+    "net8.0": {
+      "disposition": "FullySupported",
+      "properties": {
+        "supportType": "LTS"
+      }
+    },
+    "net9.0": {
+      "disposition": "FullySupported",
+      "properties": {
+        "supportType": "Current"
+      }
+    },
+    "net10.0": {
+      "disposition": "Unsupported"
+    },
+    "*": {
+      "disposition": "Unsupported"
+    }
+  }
+}
